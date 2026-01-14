@@ -1,0 +1,5 @@
+streamlit
+crewai
+python-dotenv
+crewai[tools]
+crewai[google-genai]
